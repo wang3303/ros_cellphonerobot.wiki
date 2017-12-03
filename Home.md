@@ -11,13 +11,14 @@ Check [Here](https://github.com/wang3303/ros_cellphonerobot/README.md).
 * [Tensorflow](https://www.tensorflow.org/)- This package is for running ImageNet (image identification) on Raspberry Pi.
 ## Documentation
 * Here is the documentation for concrete functions for each node and detailed explanations of the organization of the system. 
-- [Message Type](https://github.com/wang3303/ros_cellphonerobot/wiki/Message.md)
-- [Robot Resume](wang3303/ros_cellphonerobot/wiki/Resume.md)
+- [Message Type](https://github.com/wang3303/ros_cellphonerobot/wiki/Message)
+- [Robot Resume](wang3303/ros_cellphonerobot/wiki/Resume)
 - Components of system
-    - [Command Execution](wang3303/ros_cellphonerobot/wiki/Execution.md)
-    - [Sensors and feedback](wang3303/ros_cellphonerobot/wiki/Sensors.md)
-    - [Image Classification](wang3303/ros_cellphonerobot/wiki/Image.md)
-    - [Debug and test](wang3303/ros_cellphonerobot/wiki/Debug.md)
+    - [Command Execution](wang3303/ros_cellphonerobot/wiki/Execution)
+    - [Sensors and feedback](wang3303/ros_cellphonerobot/wiki/Sensors)
+    - [Image Classification](wang3303/ros_cellphonerobot/wiki/Image)
+    - [Debug and test](wang3303/ros_cellphonerobot/wiki/Debug)
+
 ## Open Source Code Implemented In This Project
 * [ImageNet](https://www.tensorflow.org/tutorials/image_recognition)- The code is reorganized to be compatible with our project.
 * [gpiozero](https://gpiozero.readthedocs.io/en/stable/)- This package is for controlling the GPIO pins on the Raspberry Pi.
