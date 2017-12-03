@@ -3,6 +3,7 @@
 ### Objective
 The presence of the resume is for spcifying the functionalities and configurations of the robot in a `.yaml` file. It makes the process of assembling robots more convenient.
 
+---
 ### Structure
 #### Command Dictionary
 ```buildoutcfg
@@ -33,5 +34,6 @@ In this section, the configuration for sensors is specified.
 
 You could also define sensor parameters such as `alert_distance`.
 
+---
 ### Summary
 The Resume helps quickly modify configuration and parameters for the robot without going to the scripts. The structure is easily extendable and is able to integrate more functions in the future.
