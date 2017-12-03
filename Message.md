@@ -1,12 +1,13 @@
 # Message Types
 
 ### Introduction
-
+Message is a crucial component of ROS. All the interaction between nodes are made more convenient via proper
+definition of message types. Below are the message types used in the package.
 ### Classification
 #### Communication
 There are several communication topics: 
-* `flag`: whether the robot is busy(will not accept execution command if in the process of of previous execution)
-* `abort_mission`: whether to abort current command
+* `flag`: (1 is free and 0 is busy) whether the robot is busy(will not accept execution command if in the process of of previous execution)
+* `abort_mission`: whether to abort current command (will abort if receive any String message)
 ...
 You could define your own topics at your convenience to coordination message passing between nodes and machines.
 
