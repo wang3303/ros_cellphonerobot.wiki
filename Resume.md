@@ -1,0 +1,25 @@
+# Resume
+
+### Objective
+The presence of the resume is for spcifying the functionalities and configurations of the robot in a `.yaml` file. It makes the process of assembling robots more convenient.
+
+### Structure
+#### Command Dictionary
+```buildoutcfg
+# {event name(published): function(name defined in ),...}
+actiondic: {w: forward, s: stop, a: left, d: right, freestyle: freestyle, f: freestyle}
+# defaut execution time for each action, but the action could be preempted before exe_time ends
+exe_time: 2000
+```
+#### Actuators Configuration
+```buildoutcfg
+# motors [IN1, IN2, EN]
+motor: {motor_l: [3,4,2], motor_r: [17,27,22],dutycycle: 100}
+```
+
+#### Sensors Configuration
+```buildoutcfg
+alert_distance: 20
+# Ultrasonic[max_distance(cm),min_distance(cm) pin:[echo=17, trigger=18]]
+ultrasonic: {max_distance: 400, min_distance: 2, pin: [23,24]}
+```
