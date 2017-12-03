@@ -1,7 +1,7 @@
 Welcome to cellphone robot project! This Wiki is part of [Project Cellphone robot](https://github.com/AGKhalil/Cellphone_Robot/wiki) and is mainly focused on the some extended functionalities, hardware control, as well as  message-passing between the android application and the ROS system resided on any linux system. In our project we decide to use [Raspberry Pi 3 Model B](https://www.raspberrypi.org/products/raspberry-pi-3-model-b/), a single-board computer with considerate computation power. 
 
 # Quick tutorial
-Check [Here](https://github.com/wang3303/ros_cellphonerobot/README.md).
+Check [Here](https://github.com/wang3303/ros_cellphonerobot/blob/master/README.md).
 
 ## External Resources
 ### Hardware
@@ -12,12 +12,12 @@ Check [Here](https://github.com/wang3303/ros_cellphonerobot/README.md).
 ## Documentation
 * Here is the documentation for concrete functions for each node and detailed explanations of the organization of the system. 
 - [Message Type](https://github.com/wang3303/ros_cellphonerobot/wiki/Message)
-- [Robot Resume](wang3303/ros_cellphonerobot/wiki/Resume)
+- [Robot Resume](https://github.com/wang3303/ros_cellphonerobot/wiki/Resume)
 - Components of system
-    - [Command Execution](wang3303/ros_cellphonerobot/wiki/Execution)
-    - [Sensors and feedback](wang3303/ros_cellphonerobot/wiki/Sensors)
-    - [Image Classification](wang3303/ros_cellphonerobot/wiki/Image)
-    - [Debug and test](wang3303/ros_cellphonerobot/wiki/Debug)
+    - [Command Execution](https://github.com/wang3303/ros_cellphonerobot/wiki/Execution)
+    - [Sensors and feedback](https://github.com/wang3303/ros_cellphonerobot/wiki/Sensors)
+    - [Image Classification](https://github.com/wang3303/ros_cellphonerobot/wiki/Image)
+    - [Debug and test](https://github.com/wang3303/ros_cellphonerobot/wiki/Debug)
 
 ## Open Source Code Implemented In This Project
 * [ImageNet](https://www.tensorflow.org/tutorials/image_recognition)- The code is reorganized to be compatible with our project.
