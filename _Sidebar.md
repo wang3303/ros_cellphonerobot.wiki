@@ -1,2 +1,2 @@
 Wiki
-- [Home](/Home)
+- [Home](/Home.md)
