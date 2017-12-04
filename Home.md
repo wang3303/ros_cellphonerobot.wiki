@@ -14,11 +14,12 @@ Check [Here](https://github.com/wang3303/ros_cellphonerobot/blob/master/README.m
 - [Message Type](https://github.com/wang3303/ros_cellphonerobot/wiki/Message)
 - [Robot Resume](https://github.com/wang3303/ros_cellphonerobot/wiki/Resume)
 - Components of system
+    - [Hardware](https://github.com/wang3303/ros_cellphonerobot/wiki/Hardware)
     - [Command Execution](https://github.com/wang3303/ros_cellphonerobot/wiki/Execution)
     - [Sensors and feedback](https://github.com/wang3303/ros_cellphonerobot/wiki/Sensors)
     - [Image Classification](https://github.com/wang3303/ros_cellphonerobot/wiki/Image)
     - [Debug and test](https://github.com/wang3303/ros_cellphonerobot/wiki/Debug)
-
+    
 ## Open Source Code Implemented In This Project
 * [ImageNet](https://www.tensorflow.org/tutorials/image_recognition)- The code is reorganized to be compatible with our project.
 * [gpiozero](https://gpiozero.readthedocs.io/en/stable/)- This package is for controlling the GPIO pins on the Raspberry Pi.
