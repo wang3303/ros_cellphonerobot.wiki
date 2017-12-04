@@ -6,7 +6,7 @@ motor, Ultrasonic sensors, and Servo.
 This class provides control for DC motors connected to H-bridge. 
 - Parameters:
     - `IN1`(int): It represents the GPIO pin number connected to IN1 on H-bridge.
-        * Notice: GPIO pin number is different from pin number (GPIO 2' pin number is 3).
+        * Notice: GPIO pin number is different from pin number (GPIO 2's pin number is 3).
     - `IN2`(int): It represents the GPIO pin number connected to IN2 on H-bridge.
     - `EN`(int): It represents the GPIO pin number connected to EN on H-bridge.
 - Functions        
