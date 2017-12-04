@@ -10,7 +10,7 @@ Check [Here](https://github.com/wang3303/ros_cellphonerobot/blob/master/README.m
 * [Robot Operating System (ROS)](http://www.ros.org/)- ROS is used as the base for organizing message passing.
 * [Tensorflow](https://www.tensorflow.org/)- This package is for running ImageNet (image identification) on Raspberry Pi.
 ## Documentation
-* Here is the documentation for concrete functions for each node and detailed explanations of the organization of the system. 
+Here is the documentation for concrete functions for each node and detailed explanations of the organization of the system. 
 - [Message Type](https://github.com/wang3303/ros_cellphonerobot/wiki/Message)
 - [Robot Resume](https://github.com/wang3303/ros_cellphonerobot/wiki/Resume)
 - Components of system
